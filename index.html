@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>blub — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0d0d1a;
+    --card: #16162a;
+    --text: #e8e8ee;
+    --muted: #9a9ac0;
+    --accent: #FF4757;
+    --link: #1E90FF;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans KR", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  header {
+    border-bottom: 1px solid #2a2a45;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  .wordmark {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin: 0;
+  }
+  .wordmark .b1 { color: #FF4757; }
+  .wordmark .l  { color: #1E90FF; }
+  .wordmark .u  { color: #2ED573; }
+  .wordmark .b2 { color: #FFD700; }
+  .meta {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 4px;
+  }
+  .lang-switch {
+    display: inline-flex;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .lang-switch a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    padding: 4px 10px;
+    border: 1px solid #2a2a45;
+    border-radius: 999px;
+  }
+  .lang-switch a:hover { color: var(--text); border-color: var(--link); }
+  h1 { font-size: 26px; margin: 32px 0 8px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; color: var(--text); }
+  p, ul { margin: 8px 0 16px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  a { color: var(--link); }
+  code {
+    background: #1d1d35;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  section + section {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px dashed #2a2a45;
+  }
+  .note {
+    background: var(--card);
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1 class="wordmark"><span class="b1">B</span><span class="l">L</span><span class="u">U</span><span class="b2">B</span></h1>
+    <div class="meta">Privacy Policy · Last updated: 2026-06-14</div>
+    <div class="lang-switch">
+      <a href="#en">English</a>
+      <a href="#ko">한국어</a>
+    </div>
+  </header>
+
+  <!-- ─────────────────────────────  ENGLISH  ───────────────────────────── -->
+  <article id="en">
+    <h1>Privacy Policy</h1>
+    <p>This Privacy Policy explains how <strong>blub</strong> (the "app"), a casual tile-matching puzzle game, collects, uses, and shares information. We collect only what is needed to run the game and your account. By using blub you agree to this policy.</p>
+
+    <section>
+      <h2>1. Information we collect</h2>
+      <h3 style="font-size:15px;margin:14px 0 4px">a. Sign-in info (optional)</h3>
+      <p>You can play blub anonymously with a local nickname only. If you choose to sign in to keep your account across devices, we receive from Apple or Google:</p>
+      <ul>
+        <li>A stable, anonymous subject identifier (Apple <code>sub</code> / Google <code>sub</code>)</li>
+        <li>The email address you authorize (you can use Apple's Hide My Email)</li>
+        <li>Your name, if provided (used only as a nickname suggestion)</li>
+      </ul>
+      <p>We store the subject identifier and your chosen nickname on our server. Email is used only for the sign-in handshake and is not stored long-term unless required by Apple / Google's protocols.</p>
+
+      <h3 style="font-size:15px;margin:14px 0 4px">b. Gameplay data</h3>
+      <ul>
+        <li>Nickname, scores (Time Attack / Endless / 1 vs 1), level reached, taps, ELO rating, win/loss/draw counts</li>
+        <li>Daily challenge attendance (ONE SHOT) and streaks</li>
+        <li>Heart pool state for the Endless mode (stored locally on your device)</li>
+      </ul>
+
+      <h3 style="font-size:15px;margin:14px 0 4px">c. Diagnostics</h3>
+      <ul>
+        <li>Self-hosted, anonymous event analytics (e.g., <code>app_open</code>, <code>game_started</code>, <code>game_over</code>) — used only to understand which modes are played and to size servers</li>
+        <li>Crash and error reports (technical stack traces) — used only to fix bugs</li>
+      </ul>
+
+      <h3 style="font-size:15px;margin:14px 0 4px">d. Advertising (rewarded only)</h3>
+      <p>blub uses <strong>Google AdMob</strong> only for an <em>opt-in</em> rewarded video in Endless mode (the "Watch ad to revive / get a heart" button). When you tap that button, Google AdMob receives standard advertising data:</p>
+      <ul>
+        <li>Your device's advertising identifier (IDFA on iOS / AAID on Android)</li>
+        <li>IP address, device model, OS, and rough region for ad delivery</li>
+      </ul>
+      <p>On iOS, the system asks for App Tracking Transparency permission before any identifier-based ads. You can decline; non-personalized ads still work.</p>
+    </section>
+
+    <section>
+      <h2>2. How we use it</h2>
+      <ul>
+        <li>To run the game and your account</li>
+        <li>To compute leaderboards, ELO ratings, and daily streaks</li>
+        <li>To diagnose crashes and improve gameplay</li>
+        <li>To deliver the rewarded ads you choose to watch</li>
+      </ul>
+      <p>We do <strong>not</strong> sell your personal data and do <strong>not</strong> use it for cross-app profiling beyond what AdMob does for the rewarded ad you opt into.</p>
+    </section>
+
+    <section>
+      <h2>3. Third parties</h2>
+      <ul>
+        <li><strong>Apple</strong> — Sign in with Apple (<a href="https://www.apple.com/legal/privacy/">privacy</a>)</li>
+        <li><strong>Google</strong> — Sign in with Google (<a href="https://policies.google.com/privacy">privacy</a>)</li>
+        <li><strong>Google AdMob</strong> — opt-in rewarded ads only (<a href="https://policies.google.com/technologies/ads">privacy</a>)</li>
+      </ul>
+      <p>blub does not use any other third-party analytics or marketing SDKs.</p>
+    </section>
+
+    <section>
+      <h2>4. Data storage and security</h2>
+      <p>Gameplay data is stored on our own server. Network traffic is encrypted with HTTPS / WSS. Sign-in tokens are verified against Apple / Google public keys and never stored. Hearts and local nicknames are stored on your device only.</p>
+    </section>
+
+    <section>
+      <h2>5. Children</h2>
+      <p>blub is intended for users 13 years of age and older. We do not knowingly collect data from children under 13. If you believe a child has provided us data, contact us and we will delete it.</p>
+    </section>
+
+    <section>
+      <h2>6. Your rights</h2>
+      <p>You can request to access or delete your account data at any time by emailing us at the address below. Deletion removes your player record, scores, and ratings from our server; advertising data held by AdMob can be managed in your device's privacy settings.</p>
+    </section>
+
+    <section>
+      <h2>7. Changes to this policy</h2>
+      <p>If we materially change this policy we will update the "Last updated" date above and, where appropriate, surface the change in the app.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+      <p>Questions, deletion requests, or anything else: <a href="mailto:sumini0715@gmail.com">sumini0715@gmail.com</a></p>
+    </section>
+  </article>
+
+  <!-- ─────────────────────────────  한국어  ───────────────────────────── -->
+  <article id="ko" style="margin-top: 48px; padding-top: 32px; border-top: 1px solid #2a2a45;">
+    <h1>개인정보처리방침</h1>
+    <p>본 정책은 캐주얼 타일 매칭 퍼즐 게임 <strong>blub</strong>(이하 "앱")이 어떤 정보를 어떻게 수집·이용·공유하는지 설명합니다. 게임 운영과 계정 유지에 꼭 필요한 정보만 수집하며, blub을 사용하면 본 정책에 동의한 것으로 간주됩니다.</p>
+
+    <section>
+      <h2>1. 수집하는 정보</h2>
+      <h3 style="font-size:15px;margin:14px 0 4px">가. 로그인 정보 (선택)</h3>
+      <p>로컬 닉네임만으로도 익명 플레이 가능합니다. 기기 간 계정 동기화를 위해 로그인하실 경우 Apple 또는 Google로부터 다음을 받습니다:</p>
+      <ul>
+        <li>안정적인 익명 식별자 (Apple <code>sub</code> / Google <code>sub</code>)</li>
+        <li>이용자가 공유를 허용한 이메일 주소 (Apple의 "이메일 가리기" 기능 사용 가능)</li>
+        <li>이용자가 제공한 경우의 이름 (닉네임 추천에만 사용)</li>
+      </ul>
+      <p>저희는 식별자와 이용자가 선택한 닉네임만 서버에 저장합니다. 이메일은 로그인 검증에만 사용되며, Apple/Google 프로토콜상 필요한 범위 외에는 장기 저장하지 않습니다.</p>
+
+      <h3 style="font-size:15px;margin:14px 0 4px">나. 게임플레이 데이터</h3>
+      <ul>
+        <li>닉네임, 점수(Time Attack / Endless / 1대1), 도달 레벨, 탭 수, ELO 레이팅, 승/패/무승부 횟수</li>
+        <li>일일 챌린지(ONE SHOT) 출석 및 연속 기록</li>
+        <li>Endless 모드의 하트 상태 (기기 로컬 저장)</li>
+      </ul>
+
+      <h3 style="font-size:15px;margin:14px 0 4px">다. 진단 정보</h3>
+      <ul>
+        <li>자체 호스팅 익명 이벤트(예: <code>app_open</code>, <code>game_started</code>, <code>game_over</code>) — 모드별 이용 파악과 서버 용량 산정에만 사용</li>
+        <li>크래시·오류 보고 (기술적 스택 트레이스) — 버그 수정에만 사용</li>
+      </ul>
+
+      <h3 style="font-size:15px;margin:14px 0 4px">라. 광고 (선택형 보상형만)</h3>
+      <p>blub은 <strong>Google AdMob</strong>을 Endless 모드의 <em>선택형 보상형 비디오</em>("부활/하트 광고 보기" 버튼) 한 곳에만 사용합니다. 이 버튼을 탭하시면 Google AdMob이 표준적인 광고 데이터를 받습니다:</p>
+      <ul>
+        <li>기기 광고 식별자 (iOS의 IDFA / Android의 AAID)</li>
+        <li>광고 전송에 필요한 IP 주소, 기기 모델, OS, 대략적 지역 정보</li>
+      </ul>
+      <p>iOS에서는 식별자 기반 광고를 보내기 전에 시스템이 추적 권한(App Tracking Transparency)을 묻습니다. 거부하셔도 비개인화 광고로 동작합니다.</p>
+    </section>
+
+    <section>
+      <h2>2. 이용 목적</h2>
+      <ul>
+        <li>게임 운영 및 계정 유지</li>
+        <li>랭킹·ELO 레이팅·연속 출석 계산</li>
+        <li>크래시 진단 및 게임 개선</li>
+        <li>이용자가 선택한 보상형 광고 전송</li>
+      </ul>
+      <p>저희는 개인정보를 <strong>판매하지 않으며</strong>, 이용자가 선택한 보상형 광고와 관련된 AdMob의 처리 범위를 넘어선 앱 간 프로파일링을 <strong>수행하지 않습니다</strong>.</p>
+    </section>
+
+    <section>
+      <h2>3. 제3자</h2>
+      <ul>
+        <li><strong>Apple</strong> — Sign in with Apple (<a href="https://www.apple.com/legal/privacy/">정책</a>)</li>
+        <li><strong>Google</strong> — Sign in with Google (<a href="https://policies.google.com/privacy">정책</a>)</li>
+        <li><strong>Google AdMob</strong> — 선택형 보상형 광고에 한정 (<a href="https://policies.google.com/technologies/ads">정책</a>)</li>
+      </ul>
+      <p>blub은 다른 제3자 분석/마케팅 SDK를 사용하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>4. 저장 및 보안</h2>
+      <p>게임플레이 데이터는 자체 서버에 저장되며, 네트워크 통신은 HTTPS/WSS로 암호화됩니다. 로그인 토큰은 Apple/Google 공개키로 검증만 하고 저장하지 않습니다. 하트와 로컬 닉네임은 기기 내에만 저장됩니다.</p>
+    </section>
+
+    <section>
+      <h2>5. 아동에 관한 사항</h2>
+      <p>blub은 만 13세 이상 이용자를 대상으로 합니다. 만 13세 미만 아동의 정보를 의도적으로 수집하지 않으며, 아동의 정보가 수집되었다고 판단되시는 경우 아래 연락처로 알려주시면 즉시 삭제합니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 이용자의 권리</h2>
+      <p>아래 이메일로 언제든 계정 데이터의 열람 또는 삭제를 요청하실 수 있습니다. 삭제 요청 시 서버의 플레이어 기록·점수·레이팅이 제거되며, AdMob이 보유한 광고 관련 데이터는 기기의 개인정보 설정에서 관리하실 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>7. 정책 변경</h2>
+      <p>본 정책이 중요하게 변경되는 경우 상단 "Last updated" 일자를 갱신하고 필요 시 앱 내에서 안내합니다.</p>
+    </section>
+
+    <section>
+      <h2>8. 연락처</h2>
+      <p>문의 및 삭제 요청 등: <a href="mailto:sumini0715@gmail.com">sumini0715@gmail.com</a></p>
+    </section>
+  </article>
+
+  <div class="note" style="margin-top:48px">
+    blub is an independent project. The information above accurately reflects what the app and its servers actually collect as of the date above.
+  </div>
+</div>
+</body>
+</html>
